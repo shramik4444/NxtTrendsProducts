@@ -52,7 +52,7 @@ class PrimeDealsSection extends Component {
         apiStatus: apiStatusConstants.success,
       })
     }
-    if (response.status === 401) {
+    if (response.status === 404) {
       this.setState({
         apiStatus: apiStatusConstants.failure,
       })

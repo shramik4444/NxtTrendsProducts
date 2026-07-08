@@ -119,6 +119,7 @@ class AllProductsSection extends Component {
         productsList: updatedData,
         apiStatus: apiStatusConstants.success,
       })
+      console.log('list -----------------', updatedData)
     } else {
       this.setState({
         apiStatus: apiStatusConstants.failure,

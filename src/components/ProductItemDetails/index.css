@@ -1,1 +1,15 @@
 /* Write your CSS here */
+.main-cont {
+  display: flex;
+  flex-direction: row;
+}
+.img-style {
+  height: 600px;
+  width: 600px;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
